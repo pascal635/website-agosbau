@@ -307,3 +307,21 @@ Terse halten. Das *Warum* festhalten, nicht nur das *Was*.
 - **`/badsanierung-achim/`: „Gesendet und indexiert“** (Verdict PASS, gecrawlt 13:44 UTC, Canonical korrekt) — von „nicht bekannt“ zu indexiert innerhalb von Minuten. Rich-Results-Prüfung: **Rezensions-Snippet erkannt** (AggregateRating aus dem LocalBusiness-Schema) → das Schema ist für ein Rich Result *berechtigt*; ob Google es ausspielt, entscheidet sich in den SERPs. Korrigiert meine Aussage von heute Mittag („keine Rich Results“): nicht ausgespielt ≠ nicht berechtigt.
 - **`/guten-fliesenleger-finden-bremen/`: „Gecrawlt – zurzeit nicht indexiert“** (Fetch erfolgreich, robots erlaubt, gecrawlt 13:44 UTC). Direkt nach dem Crawl ist das der normale Zwischenzustand — die Indexierungsentscheidung folgt in Stunden bis Tagen. **Recheck ~26.09.**; steht es nach ~2 Wochen noch so, ist es eine Qualitäts-/Prioritätsentscheidung von Google → dann Seite stärken (mehr kontextuelle Links, ggf. Inhalt vertiefen).
 - **Sitemap:** eingereicht wurde `sitemap-0.xml` (Status pending, 0 Fehler). Funktioniert, weil alle 24 URLs darin liegen. Sauberer ist zusätzlich `sitemap-index.xml`, weil Astro bei Wachstum weitere Chunks anlegt, die sonst fehlen würden — optional, 10 Sekunden.
+
+---
+
+## 2026-09-28 — Zwischencheck (6 Tage nach Runde 1): Discovery-Fix hat gegriffen
+
+**Indexierung:** `/guten-fliesenleger-finden-bremen/` **„Gesendet und indexiert“** (war am 22.09. „gecrawlt, nicht indexiert“), `/badsanierung-achim/` weiterhin indexiert. Sitemap verarbeitet (Download 25.09., 24 URLs, 0 Fehler; die GSC-Anzeige „0 indexiert“ im Sitemap-Bericht hinkt bekanntermaßen nach — die URL-Prüfung beweist die Indexierung).
+
+**Erste Wirkung der neuen Seiten (20.–25.09., 6 Tage):** Ratgeber **23 Impressionen @9,6**, davon **14 für `fliesenleger bremen` @8,4** — Seite 1 innerhalb von vier Tagen nach Indexierung. Die Startseite steht für dieselbe Query bei 17,8, Neustadt 16,6. **Hypothese:** Google bevorzugt für „fliesenleger bremen“ den Ratgeber-/Auswahl-Winkel gegenüber der Firmen-Startseite — konsistent mit der SERP (Portale, Vergleichslisten). 14 Impressionen sind zu wenig für eine Strukturentscheidung; **in Runde 2 prüfen, ob es hält.** Wenn ja: Ratgeber als Ziel für die Query akzeptieren und intern entsprechend verlinken, statt gegen Google die Startseite zu pushen. Achim-Seite: 17 Impr., **erster Klick**, @8,9.
+
+**Woche-über-Woche (13.–19.09. vs. 20.–25.09., je Tag):** 74 → 73 Impressionen/Tag, flach. 22.–24.09. mit 91/96/79 die ersten drei Tage über 75 seit dem 8.9. — zeitlich passend zum Discovery-Fix, aber drei Tage beweisen nichts. `badsanierung bremen` 44 @11,8 → 27 @13,1 (Rauschen), `badsanierung festpreis` 56 → 38 @13,3, `fliesenleger bremen` 31 @18,2 → 40 @13,4 (getragen vom Ratgeber, s. o.). `/badsanierung-bremen/` 144 Impr., **weiter 0 Klicks**. Barrierefrei 14 Impr. @22,4 — beobachten, Stichprobe zu klein.
+
+**Sistrix 28.09.:** Keywords 16 → **18**. Neu: `fliesenverlegung bremen` **#2** (Startseite; ~10 Suchen/Monat, klein) · `badsanierung kosten bremen` 10 → **6** · `badsanierung bremen` 17, `barrierefreies bad bremen` 17 unverändert. Neue Long-Tail-Query in GSC: „badsanierung aus einer hand in meiner nähe“ @8 — trifft die „Aus einer Hand“-Sektion.
+
+**GEO (Sistrix AI Check):** AGOS weiterhin 0 Prompts — nach 6 Tagen erwartbar. KPI-Prüfung bleibt Runde 2.
+
+**Entscheidung: keine Maßnahme.** Der Fix wirkt, die Daten sind zu jung für die nächste Strukturentscheidung. Runde 2 bleibt ~20.10.; dort entscheidet sich, ob der Ratgeber die „fliesenleger bremen“-Position hält und ob `/badsanierung-bremen/` aus der Null-Klick-Zone kommt.
+
+**Owner:** Pascal · Kunde: André Gostomczyk.

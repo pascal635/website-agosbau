@@ -32,3 +32,6 @@ Plan-Ziel „AGOS bei ≥3 von 8 Fragen genannt" war ohne Benchmark gesetzt. Neu
 
 ### Nächste Messung
 ~2026-10-20 (Runde 2). Gleiche Abfragen: AI Check overview/prompts/sources für AGOS + Wettbewerber-Batch.
+
+## 2026-09-28 — Zwischencheck
+- AGOS BAU / agosbau.de: **0 Prompts** (unverändert; 6 Tage nach Baseline, erwartbar). Ratgeber seit 22.09. indexiert — Voraussetzung für Zitierbarkeit jetzt erfüllt. Nächste Messung Runde 2 (~20.10.).
