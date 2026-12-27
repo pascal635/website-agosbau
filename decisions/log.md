@@ -325,3 +325,23 @@ Terse halten. Das *Warum* festhalten, nicht nur das *Was*.
 **Entscheidung: keine Maßnahme.** Der Fix wirkt, die Daten sind zu jung für die nächste Strukturentscheidung. Runde 2 bleibt ~20.10.; dort entscheidet sich, ob der Ratgeber die „fliesenleger bremen“-Position hält und ob `/badsanierung-bremen/` aus der Null-Klick-Zone kommt.
 
 **Owner:** Pascal · Kunde: André Gostomczyk.
+
+---
+
+## 2026-12-27 — Audit Gesamtlaufzeit (Google Ads · Sistrix · GSC)
+
+Vollständiger Bericht: `intake/research/audit-2026-12-27.md`.
+
+**Google Ads (erstmals ausgewertet, Konto 7618694011, 02/2024 – 08.01.2026):** 9.778,84 € → 56 Leads (175 €/Lead; 40 Formular, 12 Anrufe, 4 „Kontakt“). Such-Partner + Display: 3.177,51 € (32,5 %) → 1 Lead; Google-Suche allein 120 €/Lead. Lead-Kampagne auf der Google-Suche 111 €/Lead; Kampagne „Traffic Badsanierung Bremen“ (Klicks maximieren) 2.781,45 € → 3 Leads. Bester Suchbegriff `fliesenleger bremen`: 66 €/Lead. Alte Angebotsseite 10,9 % Conversion-Rate gegen 0,29 % der Startseite. Konto seit 08.01.2026 pausiert; die neue Website hatte nie bezahlten Traffic. Kein Tag auf der Seite, verbliebene Website-Conversion zielt auf `/danke/` (404) — ein Neustart liefe blind.
+
+**Sistrix:** Die alte Seite verlor zwischen Februar und Mai 2026 alle Rankings (31 → 0), also vor dem Relaunch; Ursache unbekannt. Seit Plan-Start (17.08.) Keywords 11 → 23, Top-10 8 → 19; Plan-Ziel 50+ nicht erreicht. `fliesenleger bremen` auf Seite 1 über den Ratgeber (Hypothese vom 28.09. bestätigt). **Bad-Cluster gefallen:** `badsanierung bremen` 17 → 22, `badsanierung bremen kosten` 1 → 6, `barrierefreies bad bremen` 17 → kein Ranking.
+
+**GEO:** AGOS seit 02.11.2026 in Google AI Overviews zitiert, aktuell 4 Prompts (Ziel ≥1 erreicht). In der Bad-Antwort steht die eigene Preistabelle wörtlich, als Anbieter genannt werden aber vier Wettbewerber.
+
+**GSC:** Zugriff wieder verloren (Property für den API-Account „unverifiziert“). Kein Verifizierungs-Token in DNS, Repo oder live; der Deploy (`mirror --delete`) entfernt alles, was nicht im Repo liegt. Schlussfolgerung, kein Beleg — die Deploy-Logs vom 22.09. sind abgelaufen. Auswertbar bleiben 18.08.–25.09. (65 Klicks, 2.696 Impressionen). Daten seit 26.09. liegen bei Google und werden nach erneuter Verifizierung abrufbar.
+
+**Entscheidung / wichtigste Maßnahme:** Messung wiederherstellen. GSC-Token als HTML-Tag ins Repo (wartet auf Token von Pascal), danach Bad-Cluster mit den Oktober–Dezember-Daten diagnostizieren. Am Bad-Cluster wird vorher nichts umgebaut — ohne GSC wäre das Raten. Ads-Neustart ist Entscheidung von Pascal/André; die Bedingungen dafür stehen im Bericht (nur Google-Suche, Conversion-Gebot, Formularseite als Ziel, Tracking vorher).
+
+**Routine:** Runde 2 (~20.10.) hat nicht stattgefunden; das Audit ersetzt sie für Ads und Sistrix. Förderangaben-Prüfung im Januar fällig.
+
+**Owner:** Pascal · Kunde: André Gostomczyk.

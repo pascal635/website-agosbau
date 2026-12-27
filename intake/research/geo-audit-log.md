@@ -35,3 +35,11 @@ Plan-Ziel „AGOS bei ≥3 von 8 Fragen genannt" war ohne Benchmark gesetzt. Neu
 
 ## 2026-09-28 — Zwischencheck
 - AGOS BAU / agosbau.de: **0 Prompts** (unverändert; 6 Tage nach Baseline, erwartbar). Ratgeber seit 22.09. indexiert — Voraussetzung für Zitierbarkeit jetzt erfüllt. Nächste Messung Runde 2 (~20.10.).
+
+## 2026-12-27 — Audit Gesamtlaufzeit
+- **AGOS BAU / agosbau.de: 4 Prompts**, alle Google AI Overviews. Verlauf: 0 bis 01.11. · 2 am 02.11. · 3–4 im November · 2 Anfang Dezember · 4 seit 25.12.
+- Prompts: „badezimmer renovieren bremen“ · „fliesenleger bremen“ · „fliesenleger verden“ · „fliesen verden“.
+- Zitierte URLs: `/badsanierung-bremen/` (3 Zitate in 1 Prompt), `/fliesenleger-verden/` (2 Prompts), `/guten-fliesenleger-finden-bremen/` (1 Prompt).
+- „badezimmer renovieren bremen“: Preistabelle von agosbau.de wörtlich übernommen; als Anbieter genannt werden Die Olligs, Bergmann, Installateur John, Budak. **Zitiert, aber nicht genannt.**
+- Vergleichsgruppe (5 Wettbewerber): 13 → 40 Prompts (37 AIO, 2 AI Mode, 1 Perplexity), diesmal nicht thematisch aufgeschlüsselt.
+- KPI „≥1 Prompt“ erreicht. Nächster KPI: in mindestens einer Antwort namentlich als Anbieter genannt.
